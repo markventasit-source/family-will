@@ -3,6 +3,7 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { LeadForm } from "@/components/LeadForm";
 import { PageLoader } from "@/components/PageLoader";
 import { Reveal } from "@/components/Reveal";
+import { StickyBar } from "@/components/StickyBar";
 import { SuccessionCalculator } from "@/components/SuccessionCalculator";
 import { TickIcon } from "@/components/TickIcon";
 
@@ -795,19 +796,7 @@ export default function HomePage() {
         </svg>
       </a>
 
-      <div className="sticky-bar">
-        <a
-          className="btn btn-wa"
-          href="https://wa.me/917592912300?text=Hi%2C%20I%20want%20to%20make%20a%20Will"
-          target="_blank"
-          rel="noopener"
-        >
-          WhatsApp
-        </a>
-        <a className="btn btn-clay" href="#start">
-          Book consultation
-        </a>
-      </div>
+      <StickyBar />
     </>
   );
 }
