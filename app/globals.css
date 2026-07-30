@@ -323,7 +323,7 @@ footer a:hover{color:#E9B682;text-decoration:underline}
 .wa:hover{transform:translateY(-3px) scale(1.05);background:#25c15f;box-shadow:0 14px 28px -8px rgba(29,168,81,.55)}
 .wa::before{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(29,168,81,.45);animation:waPulse 2.2s ease-out infinite}
 @keyframes waPulse{0%{transform:scale(.85);opacity:.7}70%{transform:scale(1.25);opacity:0}100%{opacity:0}}
-@media(max-width:760px){.wa{bottom:84px;width:50px;height:50px}}
+@media(max-width:760px){.wa{display:none}}
 
 /* Card / list hover polish */
 .myth,.offer,.feat,.rev,.addon,.about-card{
