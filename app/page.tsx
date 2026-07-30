@@ -773,7 +773,11 @@ export default function HomePage() {
           </div>
           <div className="f-bottom">
             <span>© 2026 FamilyWill, Kochi, Kerala</span>
-            <span>hello@familywill.in · +91 75929 12300</span>
+            <span>
+              <a href="mailto:hello@familywill.in">hello@familywill.in</a>
+              {" · "}
+              <a href="tel:+917592912300">+91 75929 12300</a>
+            </span>
           </div>
         </div>
       </footer>
