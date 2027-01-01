@@ -572,6 +572,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Temporarily hidden: client testimonials & stats section
       <section className="rev-sec">
         <div className="wrap">
           <p className="eyebrow">From families we have worked with</p>
@@ -628,6 +629,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      */}
 
       <section id="faq">
         <div className="wrap">
