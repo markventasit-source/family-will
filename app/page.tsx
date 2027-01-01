@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { LeadForm } from "@/components/LeadForm";
 import { PageLoader } from "@/components/PageLoader";
@@ -752,6 +753,9 @@ export default function HomePage() {
                   <a href="#start">Contact us</a>
                 </li>
                 <li>
+                  <Link href="/terms-and-conditions">Terms of Use</Link>
+                </li>
+                <li>
                   <a
                     href="https://www.truelegacy.in/"
                     target="_blank"
@@ -774,6 +778,8 @@ export default function HomePage() {
           <div className="f-bottom">
             <span>© 2026 FamilyWill, Kochi, Kerala</span>
             <span>
+              <Link href="/terms-and-conditions">Terms of Use</Link>
+              {" · "}
               <a href="mailto:hello@familywill.in">hello@familywill.in</a>
               {" · "}
               <a href="tel:+917592912300">+91 75929 12300</a>
